@@ -318,6 +318,21 @@ export const characters = [
         error:'網路不穩定，請稍後再試試',
         errorPhoto:'https://i.meee.com.tw/1mhHJDC.png'
     },
+    {
+        id: '24',
+        label: '曳爾沐',
+        fullBodyPhoto:'https://i.meee.com.tw/2S97BxD.png',
+        icon: 'https://i.meee.com.tw/GhZWF6Q.png',
+        smallBodyPhoto:'https://i.meee.com.tw/aCKodtB.png',
+        intro:'幽夢、明亮~wink大作戰',
+        gifts:[
+            {giftName:'幽夢',exp:400,price:10000,src:"https://i.meee.com.tw/BCUGrWd.png"},
+            {giftName:'明亮~wink大作戰',exp:100,price:600,src:"https://i.meee.com.tw/wpni3xV.png"}
+        ],
+        list:"https://i.meee.com.tw/1CzpEjR.png",
+        error:'網路不穩定，請稍後再試試',
+        errorPhoto:'https://i.meee.com.tw/1mhHJDC.png'
+    },
 ]
 
 
