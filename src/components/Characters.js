@@ -333,6 +333,36 @@ export const characters = [
         error:'網路不穩定，請稍後再試試',
         errorPhoto:'https://i.meee.com.tw/1mhHJDC.png'
     },
+        {
+        id: '25',
+        label: 'EXE',
+        fullBodyPhoto:'https://i.meee.com.tw/OTXyfIv.png',
+        icon: 'https://i.meee.com.tw/jkacFAz.png',
+        smallBodyPhoto:'https://i.meee.com.tw/SNgVEzj.png',
+        intro:'清影檯燈、沙海白',
+        gifts:[
+            {giftName:'清影檯燈',exp:400,price:10000,src:"https://i.meee.com.tw/r2EUwdA.png"},
+            {giftName:'沙海白',exp:100,price:450,src:"https://i.meee.com.tw/r2EUwdA.png"}
+        ],
+        list:"https://i.meee.com.tw/1CzpEjR.png",
+        error:'網路不穩定，請稍後再試試',
+        errorPhoto:'https://i.meee.com.tw/1mhHJDC.png'
+    },
+            {
+        id: '26',
+        label: '妮夏',
+        fullBodyPhoto:'https://i.meee.com.tw/uoRyuY0.png',
+        icon: 'https://i.meee.com.tw/F8m6CBF.png',
+        smallBodyPhoto:'https://i.meee.com.tw/MW416No.png',
+        intro:'學生制服包、識川',
+        gifts:[
+            {giftName:'學生制服包',exp:400,price:12000,src:"https://i.meee.com.tw/SlIvT9m.png"},
+            {giftName:'識川',exp:100,price:450,src:"https://i.meee.com.tw/kog8Sgp.png"}
+        ],
+        list:"https://i.meee.com.tw/1CzpEjR.png",
+        error:'網路不穩定，請稍後再試試',
+        errorPhoto:'https://i.meee.com.tw/1mhHJDC.png'
+    },
 ]
 
 
