@@ -342,7 +342,7 @@ export const characters = [
         intro:'清影檯燈、沙海白',
         gifts:[
             {giftName:'清影檯燈',exp:400,price:10000,src:"https://i.meee.com.tw/r2EUwdA.png"},
-            {giftName:'沙海白',exp:100,price:450,src:"https://i.meee.com.tw/r2EUwdA.png"}
+            {giftName:'沙海白',exp:100,price:450,src:"https://i.meee.com.tw/rVOuMLv.png"}
         ],
         list:"https://i.meee.com.tw/TpLFR51.png",
         error:'網路不穩定，請稍後再試試',
